@@ -1,0 +1,604 @@
+/* ========== NEW HOME PAGE SECTIONS STYLES ========== */
+
+/* Home Buttons */
+.home .home-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.home .home-buttons .btn-secondary {
+    background: transparent;
+    border: 2px solid var(--skin-color);
+    color: var(--skin-color);
+}
+
+.home .home-buttons .btn-secondary:hover {
+    background: var(--skin-color);
+    color: #ffffff;
+}
+
+/* Home About Preview Section */
+.home .home-about {
+    padding: 80px 0;
+    background: var(--bg-black-100);
+}
+
+.home .home-about .about-preview {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+.home .home-about .about-text {
+    margin-bottom: 40px;
+}
+
+.home .home-about .about-text p {
+    font-size: 18px;
+    line-height: 28px;
+    color: var(--text-black-700);
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.home .home-about .quick-info {
+    margin: 50px 0;
+}
+
+.home .home-about .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.home .home-about .info-card {
+    background: var(--bg-black-900);
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid var(--bg-black-50);
+    transition: all 0.3s ease;
+}
+
+.home .home-about .info-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.home .home-about .info-card i {
+    font-size: 40px;
+    color: var(--skin-color);
+    margin-bottom: 15px;
+}
+
+.home .home-about .info-card h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-black-900);
+    margin-bottom: 10px;
+}
+
+.home .home-about .info-card p {
+    font-size: 16px;
+    color: var(--text-black-700);
+    margin: 0;
+}
+
+.home .home-about .about-btn {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Home Services Showcase Section */
+.home .home-services {
+    padding: 80px 0;
+}
+
+.home .home-services .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.home .home-services .service-card {
+    background: var(--bg-black-100);
+    padding: 40px 30px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid var(--bg-black-50);
+    transition: all 0.3s ease;
+}
+
+.home .home-services .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border-color: var(--skin-color);
+}
+
+.home .home-services .service-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 25px;
+    background: var(--bg-black-900);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.home .home-services .service-card:hover .service-icon {
+    background: var(--skin-color);
+}
+
+.home .home-services .service-icon i {
+    font-size: 40px;
+    color: var(--skin-color);
+    transition: all 0.3s ease;
+}
+
+.home .home-services .service-card:hover .service-icon i {
+    color: #ffffff;
+}
+
+.home .home-services .service-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--text-black-900);
+    margin-bottom: 15px;
+}
+
+.home .home-services .service-card p {
+    font-size: 16px;
+    line-height: 25px;
+    color: var(--text-black-700);
+    margin: 0;
+}
+
+.home .home-services .services-btn {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Home Statistics Section */
+.home .home-stats {
+    padding: 80px 0;
+    background: var(--bg-black-100);
+}
+
+.home .home-stats .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+}
+
+.home .home-stats .stat-item {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.home .home-stats .stat-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    background: var(--bg-black-900);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--skin-color);
+}
+
+.home .home-stats .stat-icon i {
+    font-size: 30px;
+    color: var(--skin-color);
+}
+
+.home .home-stats .stat-number {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--skin-color);
+    margin: 15px 0 10px;
+}
+
+.home .home-stats .stat-item p {
+    font-size: 18px;
+    color: var(--text-black-700);
+    margin: 0;
+}
+
+/* Home Featured Projects Section */
+.home .home-projects {
+    padding: 80px 0;
+}
+
+.home .home-projects .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.home .home-projects .project-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.home .home-projects .project-img {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.home .home-projects .project-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.home .home-projects .project-card:hover .project-img img {
+    transform: scale(1.1);
+}
+
+.home .home-projects .project-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.6));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.home .home-projects .project-card:hover .project-overlay {
+    opacity: 1;
+}
+
+.home .home-projects .project-overlay h4 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.home .home-projects .project-overlay p {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.home .home-projects .project-link {
+    width: 50px;
+    height: 50px;
+    background: var(--skin-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.home .home-projects .project-link:hover {
+    transform: scale(1.1);
+}
+
+.home .home-projects .projects-btn {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Home Skills Overview Section */
+.home .home-skills {
+    padding: 80px 0;
+    background: var(--bg-black-100);
+}
+
+.home .home-skills .skills-categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.home .home-skills .skill-category {
+    background: var(--bg-black-900);
+    padding: 40px 30px;
+    border-radius: 10px;
+    border: 1px solid var(--bg-black-50);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.home .home-skills .skill-category:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border-color: var(--skin-color);
+}
+
+.home .home-skills .category-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 25px;
+    background: var(--bg-black-100);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--skin-color);
+}
+
+.home .home-skills .category-icon i {
+    font-size: 35px;
+    color: var(--skin-color);
+}
+
+.home .home-skills .skill-category h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text-black-900);
+    margin-bottom: 25px;
+}
+
+.home .home-skills .skill-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.home .home-skills .skill-list li {
+    font-size: 16px;
+    color: var(--text-black-700);
+    padding: 10px 0;
+    border-bottom: 1px solid var(--bg-black-50);
+}
+
+.home .home-skills .skill-list li:last-child {
+    border-bottom: none;
+}
+
+.home .home-skills .skill-list li i {
+    color: var(--skin-color);
+    margin-right: 10px;
+}
+
+/* Home Testimonials Preview Section */
+.home .home-testimonials {
+    padding: 80px 0;
+}
+
+.home .home-testimonials .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.home .home-testimonials .testimonial-card {
+    background: var(--bg-black-100);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid var(--bg-black-50);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.home .home-testimonials .testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.home .home-testimonials .testimonial-img {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--skin-color);
+}
+
+.home .home-testimonials .testimonial-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.home .home-testimonials .rating {
+    margin-bottom: 20px;
+}
+
+.home .home-testimonials .rating i {
+    color: #ffc107;
+    font-size: 16px;
+    margin: 0 2px;
+}
+
+.home .home-testimonials .testimonial-text {
+    font-size: 16px;
+    line-height: 26px;
+    color: var(--text-black-700);
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.home .home-testimonials .client-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-black-900);
+    margin-bottom: 5px;
+}
+
+.home .home-testimonials .client-role {
+    font-size: 14px;
+    color: var(--skin-color);
+    margin: 0;
+}
+
+.home .home-testimonials .testimonials-btn {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Home Call-to-Action Section */
+.home .home-cta {
+    padding: 100px 0;
+    background: linear-gradient(135deg, var(--skin-color), #ff6b9d);
+    position: relative;
+    overflow: hidden;
+}
+
+.home .home-cta::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    animation: pulse 15s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+.home .home-cta .cta-content {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.home .home-cta h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.home .home-cta p {
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.home .home-cta .cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.home .home-cta .btn-light {
+    background: #ffffff;
+    color: var(--skin-color);
+    border: 2px solid #ffffff;
+}
+
+.home .home-cta .btn-light:hover {
+    background: transparent;
+    color: #ffffff;
+}
+
+.home .home-cta .btn-outline {
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+.home .home-cta .btn-outline:hover {
+    background: #ffffff;
+    color: var(--skin-color);
+}
+
+/* Responsive Design for New Home Sections */
+@media (max-width: 991px) {
+    .home .home-about .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home .home-services .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home .home-stats .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home .home-projects .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home .home-skills .skills-categories {
+        grid-template-columns: 1fr;
+    }
+
+    .home .home-testimonials .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    .home .home-buttons {
+        flex-direction: column;
+    }
+
+    .home .home-about .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home .home-services .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home .home-stats .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home .home-stats .stat-number {
+        font-size: 36px;
+    }
+
+    .home .home-projects .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home .home-cta h2 {
+        font-size: 32px;
+    }
+
+    .home .home-cta p {
+        font-size: 18px;
+    }
+
+    .home .home-cta .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .home .home-cta .cta-buttons .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+}

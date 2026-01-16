@@ -1,0 +1,15 @@
+/* Override for single-page home - make all sections visible */
+.section {
+    display: block !important;
+    opacity: 1 !important;
+}
+
+/* Ensure smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Remove min-height from non-home sections for better flow */
+.section:not(.home) {
+    min-height: auto;
+}
